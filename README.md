@@ -93,13 +93,13 @@
 
 ## 👨‍💻 Author
 
-**Polamreddy Chiranjeevi Reddy**
+**Mudhireddy Madhusudhan reddy**
 
-Roll No: *22L31A5478*
+Roll No: *22L31A5462*
 
 Vignan's Institute of Information Technology (A)
 
-📧 [22l31a5478@vignaniit.edu.in] | 🔗 [https://www.linkedin.com/in/chiranjeevi-reddy-polamreddy-40774027a] 
+📧 [22l31a5462@vignaniit.edu.in] | 🔗 [www.linkedin.com/in/madhusudhan-reddy-31482a284] 
 
 ---
 
